@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "not-to-code"
 version = "0.2.0"
-description = "A descriptive engineering-quality profile of deposited research code"
+description = "Static analysis of research code in R, Python and Stata: duplication, structure and environment evidence"
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{name = "Gaurav Sood"}]
