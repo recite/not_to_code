@@ -6,7 +6,7 @@ import ast
 def read_string(text: str) -> str:
     try:
         value = ast.literal_eval(text)
-    except (ValueError, SyntaxError):
+    except ValueError, SyntaxError:
         return ""
     return value if isinstance(value, str) else ""
 

@@ -51,7 +51,7 @@ def read_tokens(a: Analysis, adapter) -> None:
                         ),
                     )
                 )
-    except (SyntaxError, ValueError, RecursionError):
+    except SyntaxError, ValueError, RecursionError:
         pass
     try:
         for t in tokenize.generate_tokens(io.StringIO(a.unit.source).readline):

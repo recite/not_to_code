@@ -16,7 +16,7 @@ for definitions, denominators, exclusions and limitations.
 
 ## Install and run
 
-Requires Python 3.11+ and a Softverse checkout with extractor version 2.4.0. The
+Requires Python 3.14+ and a Softverse checkout with extractor version 2.4.0. The
 adapter is tested against commit `38fdba9b255127b896ab68bf37871b92e729fd0c`.
 The recorded runtime matters for language parsing; this assessment used Python
 3.13.2, pinned in `.python-version`.
@@ -180,7 +180,7 @@ make ci-docker
 `make check` runs Black, isort, flake8 and pytest. `make ci-docker` builds and tests
 the installed package in the standard `python:3.14-slim` image, with both repositories
 mounted read-only. `SOFTVERSE_ROOT` can point tests at another supported checkout.
-CI checks Python 3.11 and 3.14 using the pinned Softverse source checkout, plus
+CI checks Python 3.14 using the pinned Softverse source checkout, plus
 `make check-r` with locked native dependencies. The Python wheel contains the
 assessment package; the source distribution also includes `tools/r-analysis`.
 

@@ -33,7 +33,7 @@ def restore_sources(root, output, groups, keys):
                     continue
                 try:
                     raw = content["content"].encode(content["src_encoding"] or "utf-8")
-                except (UnicodeError, LookupError):
+                except UnicodeError, LookupError:
                     continue
                 if hashlib.sha256(raw).hexdigest() == sha:
                     path = directory / sha
