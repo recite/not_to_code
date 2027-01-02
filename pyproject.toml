@@ -7,7 +7,7 @@ name = "not-to-code"
 version = "0.2.0"
 description = "Static analysis of research code in R, Python and Stata: duplication, structure and environment evidence"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 authors = [{name = "Gaurav Sood"}]
 keywords = ["research", "static-analysis", "duplication", "code-quality"]
 classifiers = [
