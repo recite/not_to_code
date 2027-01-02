@@ -55,7 +55,7 @@ def read_source(row):
     for encoding in encodings:
         try:
             return raw.decode(encoding), "complete", sha, encoding, ""
-        except (UnicodeError, LookupError):
+        except UnicodeError, LookupError:
             continue
     return None, "decode_failed", sha, None, "No confident strict decoding"
 

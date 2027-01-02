@@ -166,7 +166,7 @@ class Softverse:
                                 magic_lines.difference_update(
                                     range(token.start[0], token.end[0] + 1)
                                 )
-                    except (tokenize.TokenError, IndentationError, SyntaxError):
+                    except tokenize.TokenError, IndentationError, SyntaxError:
                         pass
                 magic = bool(magic_lines)
                 out.append(
